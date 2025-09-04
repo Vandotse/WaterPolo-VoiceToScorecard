@@ -1,0 +1,66 @@
+{
+  "page": {
+    "w": 792,
+    "h": 612,
+    "orientation": "landscape"
+  },
+  "leftGrid": {
+    "origin": [60, 110],
+    "rowHeight": 16,
+    "nameColX": 60,
+    "attColX": 220,
+    "periodColsX": {
+      "1": 260,
+      "2": 290,
+      "3": 320,
+      "4": 350,
+      "OT1": 380,
+      "OT2": 410,
+      "OT3": 440
+    },
+    "foulsBoxesX": [470, 485, 500],
+    "noteColX": 530,
+    "rowsCaps": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  },
+  "rightGrid": {
+    "origin": [400, 110],
+    "rowHeight": 16,
+    "nameColX": 400,
+    "attColX": 560,
+    "periodColsX": {
+      "1": 600,
+      "2": 630,
+      "3": 660,
+      "4": 690,
+      "OT1": 720,
+      "OT2": 750,
+      "OT3": 780
+    },
+    "foulsBoxesX": [810, 825, 840],
+    "noteColX": 870,
+    "rowsCaps": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  },
+  "timeouts": {
+    "white": [140, 420],
+    "blue": [620, 420]
+  },
+  "sprints": {
+    "period1": [380, 150],
+    "period2": [380, 170],
+    "period3": [380, 190],
+    "period4": [380, 210]
+  },
+  "remarks": {
+    "whiteOrigin": [60, 455],
+    "lineHeight": 12,
+    "lines": 20,
+    "blueOrigin": [400, 455],
+    "lineHeight": 12,
+    "lines": 20
+  },
+  "totals": {
+    "white": [140, 585],
+    "blue": [620, 585],
+    "resultWB": [380, 585]
+  }
+}
